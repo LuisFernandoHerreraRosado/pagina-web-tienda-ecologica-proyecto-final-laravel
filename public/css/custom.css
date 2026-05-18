@@ -1,0 +1,77 @@
+:root {
+    --eco-green: #2ecc71;
+    --eco-dark-green: #27ae60;
+    --eco-light-green: #e9f7ef;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.text-success {
+    color: var(--eco-green) !important;
+}
+
+.bg-success {
+    background-color: var(--eco-green) !important;
+}
+
+.btn-success {
+    background-color: var(--eco-green);
+    border-color: var(--eco-green);
+}
+
+.btn-success:hover {
+    background-color: var(--eco-dark-green);
+    border-color: var(--eco-dark-green);
+}
+
+.btn-outline-success {
+    color: var(--eco-green);
+    border-color: var(--eco-green);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--eco-green);
+    border-color: var(--eco-green);
+}
+
+.border-success {
+    border-color: var(--eco-green) !important;
+}
+
+.card-product {
+    transition: transform 0.3s ease, shadow 0.3s ease;
+}
+
+.card-product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Mobile First Adjustments */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px !important;
+    }
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+.rounded-4 { border-radius: 1rem !important; }
+.rounded-5 { border-radius: 2rem !important; }
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+.badge.bg-danger {
+    font-size: 0.6rem;
+}
